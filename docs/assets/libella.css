@@ -1,0 +1,6 @@
+/* Libella's own few lines over the shared site.css (TaskRhythm's, the same Metronome palette and fonts). */
+.brand img { width: 34px; height: 34px; flex: none; border-radius: 9px; }
+/* Not on Google Play yet: the button says so and doesn't look pressable. */
+.btn[aria-disabled="true"] { cursor: default; }
+.btn[aria-disabled="true"]:hover { transform: none; }
+.situation-cards h2 { margin-top: 0; }

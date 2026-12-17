@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Privacy policy
+    url: https://nickprotop.github.io/libella-public/privacy
+    about: What the app keeps, and how to delete it.
+  - name: Support by email
+    url: https://nickprotop.github.io/libella-public/support
+    about: Questions, and how to write to the developer.

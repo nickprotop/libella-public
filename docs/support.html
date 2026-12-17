@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support | Libella</title>
+<meta name="description" content="Help with Libella: report a problem, move to a new phone, backups, the trial, and common questions.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F5F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1620" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/bricolage_grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/libella.css">
+<script src="assets/theme.js"></script>
+<script src="assets/header.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="icon.svg" alt="" width="34" height="34"><span>Libella</span></a>
+    <nav class="site-nav" aria-label="Main"><a class="navlink" href="guide">Guide</a><a class="navlink" href="support">Support</a><a class="navlink" href="privacy">Privacy</a><details class="nav-menu"><summary aria-label="Menu" title="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="menu"><a href="guide">Guide</a><a href="support">Support</a><a href="privacy">Privacy</a></div></details><details class="theme-menu" id="theme-menu" hidden><summary aria-label="Theme" title="Theme"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></summary><div class="menu" role="group" aria-label="Theme"><button type="button" data-theme-choice="system" aria-pressed="true">System</button><button type="button" data-theme-choice="light" aria-pressed="false">Light</button><button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button></div></details><a class="btn btn-ink btn-small" href="./#get"><svg class="play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Get the app</span></a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="page">
+  <div class="wrap">
+    <div class="page-head">
+      <h1>Support</h1>
+      <p class="sub">One developer reads every message.</p>
+    </div>
+
+    <div class="contact-card">
+      <div>
+        <p class="meta">Email</p>
+        <p class="addr">nikolaos.protopapas@gmail.com</p>
+      </div>
+      <a class="btn btn-ink" href="mailto:nikolaos.protopapas@gmail.com?subject=Libella%20support">Write an email</a>
+    </div>
+
+    <div class="guide-card">
+      <div>
+        <p><strong>New to Libella?</strong></p>
+        <p class="meta">The guide walks through every screen, from the first account to the accountant's export.</p>
+      </div>
+      <a class="btn btn-quiet" href="guide">Read the guide</a>
+    </div>
+
+    <div class="prose">
+      <h2 id="bugs">Reporting a problem or an idea</h2>
+      <p>Open an issue on <a href="https://github.com/nickprotop/libella-public/issues/new/choose" rel="noopener">GitHub</a>, or write an email. These help most:</p>
+      <ol>
+        <li>What you did, step by step.</li>
+        <li>What you expected, and what happened instead.</li>
+        <li>Libella's version (Settings, What's new) and your phone's Android version.</li>
+        <li>A screenshot, if you can. Hide the amounts first with the eye button if you like.</li>
+      </ol>
+      <p>Please don't send a backup file: it holds all your money's history.</p>
+
+      <h2 id="faq">Questions</h2>
+    </div>
+
+    <div class="faq">
+      <details id="account">
+        <summary>Do I need an account, or to connect my bank?</summary>
+        <div><p>No to both. Libella works with no account and no connection. You enter payments yourself, quickly: quick add, templates and plans do most of the typing.</p></div>
+      </details>
+      <details id="domains">
+        <summary>What are the two domains?</summary>
+        <div><p>Household and Business. Each part of a payment belongs to one of them, so one receipt can be part home and part business. If you have no business, turn Business off in Settings and the app shows only your home's money.</p></div>
+      </details>
+      <details id="new-phone">
+        <summary>How do I move to a new phone?</summary>
+        <div><p>In <strong>Settings, Backup</strong>, save a backup to a cloud drive or copy the file across, then restore it on the new phone. Android's own backup doesn't carry Libella's data, by design. The purchase comes back with your Google account.</p></div>
+      </details>
+      <details id="automatic-backup">
+        <summary>Can backups happen by themselves?</summary>
+        <div><p>Yes: turn on <strong>Automatic backup</strong> and pick a folder. Libella saves one every day and keeps the last ones.</p></div>
+      </details>
+      <details id="trial">
+        <summary>What happens when the trial ends?</summary>
+        <div><p>Nothing is lost or hidden. Everything stays readable, and stats, reports, the export and backups keep working. Adding and changing payments waits for the purchase: €9.99, once.</p></div>
+      </details>
+      <details id="vat">
+        <summary>Does Libella work out my taxes?</summary>
+        <div><p>No. It records VAT and your deductible marks, and exports them for your accountant, but it never says what you owe: tax rules differ too much to guess.</p></div>
+      </details>
+      <details id="currency">
+        <summary>Can I use more than one currency?</summary>
+        <div><p>Not yet: one currency for everything, chosen on first start and changeable in Settings.</p></div>
+      </details>
+      <details id="delete">
+        <summary>How do I delete my data?</summary>
+        <div><p>Uninstall the app, or clear its storage in Android's settings. Nothing is kept anywhere else, except backups you saved yourself.</p></div>
+      </details>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Footer"><ul><li><a href="privacy">Privacy</a></li><li><a href="licenses">Licenses</a></li><li><a href="guide">Guide</a></li><li><a href="support">Support</a></li><li><a href="https://github.com/nickprotop/libella-public/issues">Report a problem</a></li></ul></nav>
+    <p>&copy; 2026 Nikolaos Protopappas</p>
+  </div>
+</footer>
+</body>
+</html>

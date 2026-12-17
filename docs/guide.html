@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User guide | Libella</title>
+<meta name="description" content="How to use Libella: the two domains and split payments, quick add and templates, Now, Month and Ahead, plans, accounts and loans, stats, the accountant's export and backups.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F5F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1620" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/bricolage_grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/libella.css">
+<script src="assets/theme.js"></script>
+<script src="assets/header.js" defer></script>
+<script src="assets/zoom.js" defer></script>
+<script src="assets/guide.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="icon.svg" alt="" width="34" height="34"><span>Libella</span></a>
+    <nav class="site-nav" aria-label="Main"><a class="navlink" href="guide">Guide</a><a class="navlink" href="support">Support</a><a class="navlink" href="privacy">Privacy</a><details class="nav-menu"><summary aria-label="Menu" title="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="menu"><a href="guide">Guide</a><a href="support">Support</a><a href="privacy">Privacy</a></div></details><details class="theme-menu" id="theme-menu" hidden><summary aria-label="Theme" title="Theme"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></summary><div class="menu" role="group" aria-label="Theme"><button type="button" data-theme-choice="system" aria-pressed="true">System</button><button type="button" data-theme-choice="light" aria-pressed="false">Light</button><button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button></div></details><a class="btn btn-ink btn-small" href="./#get"><svg class="play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Get the app</span></a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="page">
+  <div class="wrap">
+    <div class="page-head">
+      <h1>User guide</h1>
+      <p class="sub">Everything Libella does, from the first account to the accountant's export, in the app's own words.</p>
+    </div>
+
+    <aside class="start-here" aria-labelledby="start-here-title">
+      <h2 id="start-here-title">Start here: what are you doing?</h2>
+      <ul>
+        <li><strong>Paying for home and business from one pocket</strong>: <a href="#domains">The two domains</a> · <a href="#split">Splitting a payment</a> · <a href="#between">Money between domains</a></li>
+        <li><strong>Adding a coffee in two seconds</strong>: <a href="#quick-add">Quick add</a> · <a href="#templates">Templates</a></li>
+        <li><strong>Rent, bills and salary every month</strong>: <a href="#plans">Plans</a> · <a href="#needs-you">Needs you</a></li>
+        <li><strong>Will the money last until payday?</strong>: <a href="#ahead">Ahead</a> · <a href="#what-if">What if…</a></li>
+        <li><strong>A loan or a mortgage</strong>: <a href="#loans">Loans</a></li>
+        <li><strong>The accountant wants the quarter</strong>: <a href="#accountant">For the accountant</a></li>
+      </ul>
+    </aside>
+
+    <div class="guide-layout">
+    <nav class="toc" aria-label="On this page">
+      <p class="toc-title">On this page</p>
+      <ol>
+        <li><a href="#start">Getting started</a></li>
+        <li><a href="#domains">The two domains</a>
+          <ol>
+            <li><a href="#split">Splitting a payment</a></li>
+            <li><a href="#shared">Shared accounts</a></li>
+            <li><a href="#between">Money between domains</a></li>
+          </ol>
+        </li>
+        <li><a href="#adding">Adding money</a>
+          <ol>
+            <li><a href="#quick-add">Quick add</a></li>
+            <li><a href="#templates">Templates</a></li>
+            <li><a href="#editor">The payment editor</a></li>
+          </ol>
+        </li>
+        <li><a href="#ledger">Ledger: Now, Month and Ahead</a>
+          <ol>
+            <li><a href="#now">Now</a></li>
+            <li><a href="#month">Month</a></li>
+            <li><a href="#ahead">Ahead</a></li>
+          </ol>
+        </li>
+        <li><a href="#plans">Plans</a></li>
+        <li><a href="#accounts">Accounts</a>
+          <ol>
+            <li><a href="#cards">Credit cards</a></li>
+            <li><a href="#savings">Savings and investments</a></li>
+            <li><a href="#people">People</a></li>
+          </ol>
+        </li>
+        <li><a href="#loans">Loans</a></li>
+        <li><a href="#stats">Stats and reports</a>
+          <ol>
+            <li><a href="#needs">Needs and your usual</a></li>
+            <li><a href="#stats-pages">The Stats pages</a></li>
+            <li><a href="#reports">Reports</a></li>
+          </ol>
+        </li>
+        <li><a href="#limits">Limits and goals</a></li>
+        <li><a href="#search">Search and filters</a></li>
+        <li><a href="#accountant">For the accountant</a></li>
+        <li><a href="#backup">Backups and moving phones</a></li>
+        <li><a href="#settings">Settings and personalising</a></li>
+        <li><a href="#undo">Undo</a></li>
+        <li><a href="#help">Getting help</a></li>
+      </ol>
+    </nav>
+
+    <div class="prose">
+      <h2 id="start">Getting started</h2>
+      <p>The first time you open Libella it asks three things. <strong>Your money is in…</strong>: the currency of your accounts and totals. <strong>Household only, or a business too?</strong>: with a business, every payment (or every part of one) belongs to the household or the business; with <strong>Household only</strong>, Libella reads as a plain personal money app and never mentions domains. Then <strong>Where's your money?</strong>: tap a kind (Bank account, Cash, Credit card, Savings, Investment, Loan or mortgage, Business bank) and type what it holds today, in its own words: cash "In your wallet now", a bank "Balance today, as your bank app shows it", a card "Owed today". Add more later whenever you like. Moving from another phone? <strong>Restore from a backup</strong> brings everything back instead.</p>
+      <p>There's no account to make and nothing to connect: you enter payments yourself, and <a href="#quick-add">quick add</a>, <a href="#templates">templates</a> and <a href="#plans">plans</a> do most of the typing. Libella is free with everything for a month, then €9.99 once.</p>
+      <p>Four tabs sit at the bottom: <strong>Ledger</strong> (where you are, how you got here, where you're heading), <strong>Stats</strong>, <strong>Accounts</strong> and <strong>Plans</strong>. The round button on each adds what that page is about: a payment on Ledger, <strong>+ Account</strong>, <strong>+ Plan</strong>, <strong>+ Limit</strong>. Settings is the gear at the top right.</p>
+
+      <h2 id="domains">The two domains</h2>
+      <p>With Business on, every amount belongs to one of two domains, <strong>Household</strong> or <strong>Business</strong>. The domain belongs to the money, not to its labels: Electricity is one category and the power company one payee, whether the bill is the home's or the practice's. Stats then shows the one category split by domain (Electricity: Household €640, Business €420).</p>
+      <p>A payment's domain comes from its plan if it has one, otherwise from its account (the practice's bank is Business, the personal card Household). An account used for both, such as cash, takes the domain this payee had last time. It's always one tap to change.</p>
+      <p>Every main page has a filter at the top right: <strong>Household</strong>, <strong>Business</strong> or <strong>Both domains</strong>. Household is the default. Where accounts of both domains show together, a house or a briefcase marks each one.</p>
+
+      <h3 id="split">Splitting a payment</h3>
+      <p>A supermarket receipt of €80 can be €55 of food and €15 of cleaning for the home, and €10 of supplies for the practice. Enter it once: in the payment editor tap <strong>Split it</strong>, under the amount. You get two parts; tap one to open it, and <strong>Add a part</strong> for more. Each part has its own amount, category, need, domain, tags and note, and can name its own payee.</p>
+      <figure class="phone guide-shot">
+        <picture>
+          <source srcset="assets/shots/05-split-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+          <img src="assets/shots/05-split-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="The payment editor with an €80 supermarket payment in three parts: Supermarket €55 and Cleaning €15 for the household, Office and supplies €10 for the business.">
+        </picture>
+      </figure>
+      <p>A split's amount is its parts added up; you change a part, never the total. If you typed an amount before splitting, a quiet line says how far the parts are from it (<em>"You typed €120: the parts are €10 more"</em>). <strong>One part</strong> goes back to a single category for the whole amount.</p>
+      <ul>
+        <li><strong>Split like last time</strong>: a payee remembers its last split and offers it again, with any amount.</li>
+        <li><strong>Paid from two accounts</strong>: open a part and change its <strong>Paid from</strong>. €30 on the card and €12 in cash shows as one line, "Card + Cash", and each account's balance stays true. Deleting it deletes both.</li>
+        <li><strong>A part going the other way</strong>: fees taken off a payout, tax off a salary, an old phone traded in. Mark the part's way, and it takes off the total (<em>"Goes the other way: takes off the total"</em>) while counting on its own side.</li>
+      </ul>
+      <details class="guide-details">
+        <summary>Details: a fee kept on the way</summary>
+        <p>On money in, <strong>Fee taken off</strong> records what the payer paid and what was kept: a client pays €40, the bank keeps €1, €39 reaches your account. The €40 counts as the client's, the €1 as money out to the bank, and the payment's amount is what reached the account.</p>
+      </details>
+
+      <h3 id="shared">Shared accounts</h3>
+      <p>An account can belong to both domains: cash, a joint card. It then holds each domain's share. When you add it, <strong>Of the start, the business's</strong> says how much of the starting balance is the business's; the rest is the household's. After that, every payment part moves its own domain's share, so Cash €820 can be Household €300 · Business €520. The Household and Business views count only their share; Both domains counts the whole.</p>
+      <p>When one domain spends more than it holds, the account's page says so in amber (<em>"The household has used €40 of the business's money in Cash"</em>) and offers <strong>Record it as profits withdrawn</strong> (or <strong>capital put in</strong>, the other way).</p>
+
+      <h3 id="between">Money between domains</h3>
+      <p>Moving money is a <strong>Transfer</strong> in the payment editor. Between a business account and a household one, the accounts decide what it is, and the editor says so:</p>
+      <ul>
+        <li><strong>Profits withdrawn</strong>: Business → Household. Income for the household, never a cost for the business.</li>
+        <li><strong>Capital put in</strong>: Household → Business. The owner's money in, never the business's income.</li>
+      </ul>
+      <p>With a shared account in the move, chips offer <strong>Just moving</strong> (the default: money changes place, not domain) and the moves its accounts allow. Inside one shared account, a move changes only each domain's share; no money moves. Stats shows both moves on their own lines, and in Both domains they cancel out.</p>
+
+      <h2 id="adding">Adding money</h2>
+      <h3 id="quick-add">Quick add</h3>
+      <p>The round <strong>+</strong> on Ledger opens quick add (on Accounts, Plans and Limits, a long press on their button does). <strong>Type it as you'd say it</strong>: an amount and a payee, then an account, a day, <strong>#tags</strong> or how often if you like.</p>
+      <ul>
+        <li><em>"supermarket 80"</em>, <em>"80,50 bakery"</em>: either decimal mark works.</li>
+        <li><em>"fuel 45 card"</em>, <em>"office rent 900 business bank"</em>: the account by name.</li>
+        <li><em>"salary 2400"</em>, <em>"refund +150"</em>: money in.</li>
+        <li><em>"lunch 18 #work"</em>, <em>"coffee 3 yesterday"</em>, <em>"dinner 60 on 12 Dec"</em>.</li>
+        <li><em>"rent 600 every month on the 1st"</em>: a <a href="#plans">plan</a>.</li>
+      </ul>
+      <p>What it understood shows as chips under the field: In or Out, the amount, the payee, the account, the category this payee had last, its need, the domain and the day. Tap the account, category or day chip to choose another. The need chip shows a suggestion, <em>"Last time: Avoidable"</em>; it's never chosen for you, and a tap takes it. Libella picks no account for you: the one you typed, else the payee's last, else it asks. Then <strong>Add</strong>, or <strong>Edit</strong> for the full editor with all of it filled in.</p>
+      <figure class="phone guide-shot">
+        <picture>
+          <source srcset="assets/shots/02-quickadd-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+          <img src="assets/shots/02-quickadd-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="Quick add with “trattoria 46 card” typed, and its chips: Out, €46, Trattoria, Card, Restaurants, Last time: Avoidable, Household and Today.">
+        </picture>
+      </figure>
+      <p>A payment that looks like one already there (same amount, day and payee) asks first: <strong>Add again</strong>, or leave it.</p>
+
+      <h3 id="templates">Templates</h3>
+      <p>A template is a payment you add often, kept to fill in again: in or out, payee, account, category (a split as shares, so any amount splits the same way), need, domain and tags. Everything but the date.</p>
+      <ul>
+        <li><strong>In quick add</strong>, before you type, your <strong>Pinned templates</strong> come first (four at most), then <strong>All templates</strong>. Typing narrows them to the ones whose name or payee matches, and a sentence starting with a template's name uses it: <em>"coffee 3"</em>, or <em>"coffee 3 cash"</em> to pay from another account.</li>
+        <li><strong>Its amount</strong> is asked each time, with last time's as a hint (<em>"Coffee: how much?"</em>), or kept: then a tap adds it at once. In the lists, a template shows an amount only when it keeps one.</li>
+        <li><strong>In the payment editor</strong>, a new payment has <strong>From a template</strong>; a saved one's <strong>⋮</strong> menu has <strong>Fill from a template</strong> and <strong>Save as a template</strong>. On an empty payment it fills at once. Over rows already set, it lists what changes (old → new) and asks: <strong>Fill all</strong> or <strong>Only the empty rows</strong>. The date, and an amount already typed, never change, and Undo follows either.</li>
+        <li><strong>Settings › Lists › Templates</strong>: the pinned ones first (arrows set their order), then the rest; <strong>+ Template</strong> starts a blank one. Each opens in the payment editor with its <strong>Name, as quick add shows it</strong>, <strong>Ask the amount each time</strong> and <strong>Pinned in quick add</strong>. Deleting a template never touches the payments made from it.</li>
+      </ul>
+      <figure class="phone guide-shot">
+        <picture>
+          <source srcset="assets/shots/03-template-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+          <img src="assets/shots/03-template-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="The Coffee template asking “Coffee: how much?”, with 3.50 typed and “Last time €3.50” under it.">
+        </picture>
+      </figure>
+
+      <h3 id="editor">The payment editor</h3>
+      <p>At the top, <strong>Out</strong>, <strong>In</strong> or <strong>Transfer</strong>, then the amount, big. Every amount opens Libella's own keypad, which also adds up: <em>12,40 + 7,60</em>, or <em>600 ÷ 3</em>. Under it, <a href="#split">Split it</a>, then one card of rows, each with its current value, a tap opening the choice: payee, category, need, domain, account, date and <strong>Repeats</strong>. <strong>Tags and note</strong> and <strong>For the accountant</strong> open when you need them.</p>
+      <ul>
+        <li><strong>Category</strong> opens on your recent ones, with a search field; a name not there offers <strong>New category</strong>, and the pencil edits the list in place. Categories nest as deep as you like.</li>
+        <li><strong>Need</strong> on money out is <strong>Fixed</strong>, <strong>Unavoidable</strong> or <strong>Avoidable</strong>; on money in, <strong>Regular</strong> or <strong>Occasional</strong> (see <a href="#needs">Needs</a>).</li>
+        <li><strong>Account</strong> shows the usual ones first, with their balances; a long press opens an account's page.</li>
+      </ul>
+      <p><strong>Save</strong> saves, or says what's missing (<em>"Add an amount first"</em>). A page you didn't touch closes without asking.</p>
+
+      <h2 id="ledger">Ledger: Now, Month and Ahead</h2>
+      <p>The first tab holds three views, switched by the pills at the top: where you are, how you got here, and where you're heading. The magnifier opens <a href="#search">Search</a>.</p>
+
+      <h3 id="now">Now</h3>
+      <p>The top card says what you have, what you owe and your <strong>Everyday money</strong>; with both domains shown, a line each for <strong>Household</strong> and <strong>Business</strong>, which opens Accounts there. Then the month so far: in, out and still due, and <strong>the level</strong>, a bubble that sits in the middle when the month runs as usual, left when under and right when over, with the words (<em>"€140 under your usual"</em>).</p>
+      <figure class="phone guide-shot">
+        <picture>
+          <source srcset="assets/shots/01-now-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+          <img src="assets/shots/01-now-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="The Now screen: what you have and what you owe, everyday money split between Household and Business, December so far against as usual, and a power bill two days late under Needs you.">
+        </picture>
+      </figure>
+      <p id="needs-you"><strong>Needs you</strong> lists what's due today, in saffron, and what's late, in amber with the days (<em>"2 days late"</em>), each with <strong>Paid</strong> or <strong>Received</strong>. It also warns of payments an account won't cover in the next few days: <em>"Rent €600 · Fri 1 · Bank will be €120 short"</em>, with <strong>Move money in</strong>. Under it, <strong>Today</strong> shows what you entered today. A quiet line appears when a <a href="#limits">limit</a> is close, and on the first of the month when <a href="#reports">its report</a> is ready.</p>
+
+      <h3 id="month">Month</h3>
+      <p>How you got here: in and out for the period, a level for each need, then every payment by day, each marked with its domain (a split one carries both marks). The period chip chooses <strong>Month</strong>, <strong>3 months</strong>, <strong>Quarter</strong>, <strong>Year</strong> or <strong>Custom…</strong>, and the arrows step by it. Tap a payment to open it.</p>
+      <figure class="phone guide-shot">
+        <picture>
+          <source srcset="assets/shots/04-month-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+          <img src="assets/shots/04-month-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="The month's payments by day, each with a house for the household or a briefcase for the business; the split Supermarket payment shows both.">
+        </picture>
+      </figure>
+      <p>Paid on the 25th? <strong>Settings › Dates › My month starts on</strong> makes a month run from payday to the day before the next. Month, Now's "so far" and your usual all count from it.</p>
+
+      <h3 id="ahead">Ahead</h3>
+      <p>Where you're heading. The headline is <strong>Your lowest point ahead</strong>, its amount and its day, then a small bar for each day's balance (today in saffron, below the line under zero). It looks to the end of this month and the next two; <strong>Look further</strong> stretches it. It starts from your everyday money now, with what's due or late counted as paid today, and every plan paid as it comes, amounts that vary at their estimate. Below, every expected payment by week, each with the balance after it; ones you recorded ahead of their day say <strong>Already recorded</strong>. Tap one to pay, skip or move it.</p>
+      <figure class="phone guide-shot">
+        <picture>
+          <source srcset="assets/shots/06-ahead-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+          <img src="assets/shots/06-ahead-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="Ahead: the lowest point, €7,694 on Wed Feb 3, a bar for each day's balance, and What if… with Can I afford it?, Stop a plan and Change a bill's date.">
+        </picture>
+      </figure>
+      <p id="what-if"><strong>What if…</strong> redraws the bars, the change solid and the way it is faint:</p>
+      <ul>
+        <li><strong>Can I afford it?</strong> An amount and a day. <em>"Yes: your lowest would be €2,100 on 28 Jan"</em>, or <em>"Not yet"</em> with the first safe day (<em>"Safe from 26 Jan"</em>). It keeps your <strong>Cushion</strong> aside (Settings › Money; zero unless you set one).</li>
+        <li><strong>Stop a plan</strong>: what stopping it saves over the next year, and the line without it.</li>
+        <li><strong>Change a bill's date</strong>: the line with a plan's next payment on another day, up to the day before the one after it.</li>
+      </ul>
+
+      <h2 id="plans">Plans</h2>
+      <p>A plan is a payment that comes back: rent, salary, the power bill, a subscription, a card or a loan's payment. Make one by choosing <strong>Repeats</strong> in the payment editor (daily to yearly, workdays, the last day of the month, ending after a number of times or on a date), by typing it in quick add, or with <strong>+ Plan</strong>. The Plans tab lists them under <strong>Money out</strong>, <strong>Money in</strong> and <strong>Moves and card payments</strong>, following the ledger's domain filter.</p>
+      <p>Each plan has its own way of arriving:</p>
+      <ul>
+        <li><strong>Waits for you</strong> (the default): on its date it shows under <a href="#needs-you">Needs you</a> and one tap records it. Not recorded after its day, it's late, in amber.</li>
+        <li><strong>Records itself</strong>: for fixed direct debits such as a subscription; it's recorded on its date by itself and can be changed afterwards. If its account would go short, it's held instead and waits for you, asking <em>"Bank was short: did it go through?"</em>.</li>
+      </ul>
+      <figure class="phone guide-shot">
+        <picture>
+          <source srcset="assets/shots/10-plans-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+          <img src="assets/shots/10-plans-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="Plans: the power company late, the water company due today, the internet provider and music streaming recording themselves, each with a strip of its twelve months.">
+        </picture>
+      </figure>
+      <p><strong>Paid</strong> (or <strong>Received</strong>) opens a short sheet: the amount, the account and the day paid can change before you confirm. <strong>Skip this time</strong> passes one by; a skipped one stays on the plan's page, struck through, and a tap brings it back. <strong>Change the plan</strong> changes every payment. A loan's payment is never skipped, only paid, late if need be.</p>
+      <p>Under each plan, <strong>its year</strong>, a cell a month: filled when paid, outlined amber when paid late, saffron when it's due now, outlined when coming. A plan's page lists its payments, those paid first, then the next twelve.</p>
+      <details class="guide-details">
+        <summary>Details: amounts that vary, and the card's payment</summary>
+        <p>Turn on <strong>Amount varies</strong> for a bill whose amount you only know when it comes. Needs you then shows it as <em>"Power · amount?"</em> (or <em>"about €90"</em> once one was paid), and Paid opens with the amount empty. Ahead plans with the last amount paid. A card's payment (<a href="#cards">below</a>) varies by itself, planned at what the card owes today.</p>
+      </details>
+
+      <h2 id="accounts">Accounts</h2>
+      <p>The Accounts tab lists every account with its balance, grouped by domain (<strong>Household</strong>, <strong>Business</strong>, <strong>Shared</strong>) or by type (Banks, Cash, Cards, Savings, Investments, Loans, People), chosen in its filter. Each group's heading has its total, and at the top <strong>You have</strong>, <strong>You owe</strong> and <strong>In all</strong>. The arrows button puts accounts in order.</p>
+      <figure class="phone guide-shot">
+        <picture>
+          <source srcset="assets/shots/08-accounts-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+          <img src="assets/shots/08-accounts-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="Accounts grouped by Household, Business and Shared, with You have, You owe and In all at the top.">
+        </picture>
+      </figure>
+      <p><strong>Everyday money</strong> is cash, banks and cards; savings and investments are marked <strong>Not everyday money</strong>. Now, Month and Ahead count everyday money; Stats counts every account. Each page's filter chooses which accounts it counts, and its subtitle says so (<em>"5 of 6 accounts"</em>).</p>
+      <p>Tap an account for its page: its payments, each with the balance after it, <strong>Coming up</strong>, and <strong>Add a payment</strong> with the account already chosen. Its balance off from the bank's? <strong>The bank says another figure?</strong> takes the bank's balance today; the difference goes into its start, and the payments recorded stay.</p>
+      <details class="guide-details">
+        <summary>Details: closing an account</summary>
+        <p>An account with payments is closed, not deleted: <strong>Close account</strong> needs a zero balance (each domain's share too, for a shared one) and no plan or card's payment using it. Its payments stay in the ledger and Stats, and it can be opened again from <strong>Accounts › Closed</strong>. An account with no payments is simply deleted.</p>
+      </details>
+
+      <h3 id="cards">Credit cards</h3>
+      <p>A card's balance is what it owes. Under <strong>Limit and payment</strong> give it a <strong>Credit limit</strong> (it then shows <em>"€1,690 available"</em>), a <strong>Payment day</strong> and the account it's <strong>Paid from</strong>. With both, a plan to pay the card comes back on that day and waits for you, its amount what the card owes, changed to the statement's when you confirm. A debit card isn't an account: what you pay with it is your bank's.</p>
+
+      <h3 id="savings">Savings and investments</h3>
+      <p>A savings account can carry a <a href="#limits">goal</a>. An investment holds only a value: on its page, <strong>Update its value</strong> takes what it's worth today, and the difference goes into its start.</p>
+
+      <h3 id="people">People</h3>
+      <p>Money lent and owed between you and a person is a <strong>Person</strong> account, kept only on your phone. Above zero they owe you, below zero you owe them. On their page: <strong>Lent or paid for them</strong>, <strong>Settle up</strong>, and <strong>They paid for me</strong> for something they paid on your behalf.</p>
+
+      <h2 id="loans">Loans</h2>
+      <p>A loan is an account that owes. Only two things are needed: a name and what's owed today (<strong>Already had it</strong>), or what you borrowed and the account it went into (<strong>Just took it</strong>). Without a monthly payment it's a balance owed, paid off by moving money into it.</p>
+      <p><strong>Add the monthly payment</strong> for the rest: the interest rate, the next payment's day, the payments left and the account paying it. Each payment then waits for you with its interest counted apart, and you see when the loan ends. Check the preview (<em>"€253.52 a month, paid off by Dec 2029"</em>) against the bank's. Under <strong>More terms</strong>, rarer ones:</p>
+      <ul>
+        <li><strong>How it's paid back</strong>: <strong>Equal payments</strong> (most loans), <strong>Equal capital</strong> (the payment falls over time) or <strong>Interest only</strong>; a <strong>balloon</strong> left for the last payment; months paying only the interest first.</li>
+        <li><strong>Interest counted</strong> <strong>By the day</strong>, as most banks do, or <strong>By the month</strong>.</li>
+        <li><strong>The bank's monthly payment</strong>, kept as it is (its insurance or fees in it), the end following from it; <strong>Interest rounding</strong> and <strong>Last payment</strong> to match a bank's schedule to the cent.</li>
+      </ul>
+      <p><strong>Interest counts in</strong> a category you pick, or <strong>Not counted as spending</strong>: still recorded so balances stay right, but left out of Month and Stats. Only the interest is ever a cost; the capital pays the loan down. A <strong>Lender</strong> names the payee of each payment's interest.</p>
+      <figure class="phone guide-shot">
+        <picture>
+          <source srcset="assets/shots/09-loan-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+          <img src="assets/shots/09-loan-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="The car loan's page: €8,600 owed, next payment €253.52 with €27.95 of interest, paid off Dec 2029, with Record a payment, its plan, Pay extra, Pay it off sooner? and The bank says another figure?">
+        </picture>
+      </figure>
+      <p>The loan's page shows what's owed, how much is paid off, the next payment and its interest, and interest this year and since added. From it:</p>
+      <ul>
+        <li><strong>Record a payment</strong> pays the next monthly payment, split into interest and capital from the schedule. <strong>Its plan</strong> lists every payment to the end, each with its interest, capital and what's owed after.</li>
+        <li><strong>Pay extra</strong>: a one-off repayment that <strong>Ends it sooner</strong> or <strong>Lowers the payment</strong>.</li>
+        <li><strong>Pay it off sooner?</strong> tries it first: <strong>Once, now</strong> or <strong>More each month</strong>, showing the new end and the interest saved.</li>
+        <li><strong>The bank says another figure?</strong>: type what the statement says is owed today; the difference goes into what the loan started from.</li>
+        <li><strong>Rate changes</strong>: for a variable rate, <strong>Add a rate change</strong> from a date. Either <strong>The payment changes</strong> or <strong>The end moves</strong>; the bank decides which.</li>
+      </ul>
+
+      <h2 id="stats">Stats and reports</h2>
+      <p>The Stats tab answers questions rather than drawing a pie. Pills at the top: <strong>In &amp; Out</strong>, <strong>Out</strong>, <strong>In</strong> and <strong>Net worth</strong>; a period (Month by default, as Month's chip) and the domain filter. Each figure compares with the same days of the period before: December so far against November so far.</p>
+
+      <h3 id="needs">Needs and your usual</h3>
+      <p>Each payment, or each part, has a need, and Stats groups by it:</p>
+      <ul>
+        <li><strong>Fixed</strong>: the same each time, set by a contract: rent, insurance, a subscription.</li>
+        <li><strong>Unavoidable</strong>: needed, but the amount varies: food, fuel, bills, medicine.</li>
+        <li><strong>Avoidable</strong>: you could have gone without: eating out, treats, gifts.</li>
+        <li>Money in is <strong>Regular</strong> (a salary, rent you're paid) or <strong>Occasional</strong> (a gift, a refund, a sale).</li>
+      </ul>
+      <p>Payments with no need are <strong>Not set</strong>, a line of their own; its page lets you sort them, one tap each. <strong>Your usual</strong> is what a month looks like for you, at the same point of the month, over the last six months. It shows after three months of payments; until then the level says so. Once there's a year, a second line compares with the same month last year.</p>
+
+      <h3 id="stats-pages">The Stats pages</h3>
+      <ul>
+        <li><strong>In &amp; Out</strong>: in, out and <strong>Left over</strong>, against your usual month; each month's bars; <strong>Everything, both ways</strong>, by <strong>Category</strong>, <strong>Payee</strong>, <strong>Need</strong> or <strong>Tag</strong>; <strong>Where your income went</strong>; with both domains, Business and Household a line each, and <strong>The business</strong>: profit, what was taken out, and the VAT recorded this quarter.</li>
+        <li><strong>Out</strong>: where it goes, by need with each one's level, top categories, <strong>What changed</strong>, then <strong>By weekday</strong>, <strong>Each day</strong> and the <strong>Largest payments</strong>.</li>
+        <li><strong>In</strong>: where it comes from, the top payers, <strong>Did it arrive on time?</strong> and <strong>How steady</strong> your income is.</li>
+        <li><strong>Net worth</strong>: what you have less what you owe at each month's end, over 12 months, 2 years or all; what moved it this month; your everyday money's next three months; what was left over each month; fixed costs, and what your plans cost a year.</li>
+      </ul>
+      <figure class="phone guide-shot">
+        <picture>
+          <source srcset="assets/shots/07-stats-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+          <img src="assets/shots/07-stats-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="Stats, In &amp; Out: in €2,470, out €1,497, €973 left over, your usual month, and each month's bars.">
+        </picture>
+      </figure>
+      <p>Tap any line, a category, payee, need or tag, for its own page: over time against your usual month, this year against last by the same date, its sub-categories, where it went or who paid it, its split by domain, and its payments. Every top list ends in <strong>Show all</strong>, sortable by amount, change or name.</p>
+
+      <h3 id="reports">Reports</h3>
+      <p>On the first of the month Now shows <em>"Your November is ready"</em>: in, out and left over against your usual, where it went, what changed, who you paid and who paid you, plans paid on time or late, loan interest, and next month at a glance. <strong>Your 2026</strong> does the same for a year. Open any month's or year's from Stats by its period. <strong>Save as PDF</strong> or <strong>Share</strong> sends it to any app.</p>
+
+      <h2 id="limits">Limits and goals</h2>
+      <p>A <strong>limit</strong> is a monthly ceiling on a need (Avoidable, say) or a category, for a domain: <em>"Eating out: €56 of €150"</em>. Set one with <strong>+ Limit</strong> on the Plans tab's <strong>Limits</strong> pill, or <strong>Set a monthly limit</strong> from a category's or need's page in Stats. What isn't spent doesn't carry over. Stats shows each bar by its level, and Now says when one is close.</p>
+      <figure class="phone guide-shot">
+        <picture>
+          <source srcset="assets/shots/11-limits-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+          <img src="assets/shots/11-limits-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="Limits: Eating out €56 of €150 for the household, and Avoidable €61 of €300 for both domains.">
+        </picture>
+      </figure>
+      <p>A <strong>goal</strong> lives on a savings account's page: <strong>Set a goal</strong>, a target and, if you like, a date. Choose <strong>Count the whole balance</strong> or <strong>Count only what goes in from now</strong>. It shows how far you are and what's needed a month to get there.</p>
+
+      <h2 id="search">Search and filters</h2>
+      <p>The magnifier on Ledger, Stats and an account's page opens <strong>Search</strong>: type a payee, category, note, tag or amount, and narrow with chips for the period, the accounts, a category (or <strong>No category</strong>), a tag, the domain, <strong>Marked deductible</strong> and an amount range. Results come by day, with their total.</p>
+      <p>Every page's filter, top right, is the same sheet: the domain to <strong>Show</strong> and the <strong>Accounts</strong> it counts, with <strong>Everyday money</strong> and <strong>All</strong> as quick picks. On Accounts it also chooses <strong>Group accounts by</strong>.</p>
+
+      <h2 id="accountant">For the accountant</h2>
+      <p>Libella records what your accountant needs and exports it; it never says what tax is owed.</p>
+      <ul>
+        <li>On a Business part, <strong>For the accountant</strong> in the editor holds <strong>Deductible</strong> or <strong>Not deductible</strong>, the <strong>VAT rate</strong> or the VAT amount, and for the payment the supplier's <strong>Tax number (VAT ID)</strong>. The mark is your own: Libella doesn't decide what is deductible.</li>
+        <li>A category can carry a deductible default and a VAT rate, which its Business payments start with; a sub-category takes its parent's. Household parts never show VAT.</li>
+        <li><strong>Settings › Backup and export › Export for the accountant</strong>: pick a period and domain, see the deductible total and VAT paid and charged, then <strong>Save as CSV</strong> or <strong>Share</strong> it. Every part of every payment is a line, with its category, domain, account, deductible mark, VAT, tax number, tags and note; moves between accounts and domains have lines too.</li>
+      </ul>
+
+      <h2 id="backup">Backups and moving phones</h2>
+      <p>Everything stays on your phone, so the backups are yours to keep. In <strong>Settings › Backup and export</strong>:</p>
+      <ul>
+        <li><strong>Back up now</strong> saves everything (accounts, payments, plans, settings) into a file you choose.</li>
+        <li><strong>Automatic backup</strong> saves one every day into a folder you pick, and keeps the last ones. Settings says when the last was made, or that it failed.</li>
+        <li><strong>Restore from a backup…</strong> replaces everything with it, after asking. A damaged file, or one from a newer Libella, is refused and nothing changes. A copy of what was there is kept first: <strong>Undo restore</strong> puts it back, for a week.</li>
+      </ul>
+      <p>Moving to a new phone: save a backup to a cloud drive or copy the file across, then choose <strong>Restore from a backup</strong> on the new phone's welcome screen. Android's own backup doesn't carry Libella's data, by design. A backup holds your whole money history: keep it somewhere private.</p>
+
+      <h2 id="settings">Settings and personalising</h2>
+      <p>Settings is one page, in sections:</p>
+      <ul>
+        <li><strong>General</strong>: <strong>Open the app on</strong> Now, Month, Ahead, Stats or <strong>Where I left it</strong>; <strong>Business</strong> on or off (off, every account counts as one money; nothing is deleted); <strong>Reminders</strong>: the <strong>Time</strong> of the daily one, and which kinds: <strong>Due today</strong>, <strong>Late</strong>, <strong>Not enough money</strong> (tomorrow's payments an account can't cover). A reminder opens Now. <strong>Shortfalls shown on Now</strong> sets how many days ahead.</li>
+        <li><strong>Money</strong>: <strong>Base currency</strong> (one for everything; changing it relabels, nothing is converted), <strong>Cushion</strong>, <strong>Numbers</strong>, <strong>Cents always</strong>; the colours, each a switch, all on: <strong>Money out in orange</strong>, <strong>Below zero in red</strong>, <strong>What you owe in purple</strong> (off, each shows in ink; money in is always green, and late always amber); and <strong>Hide amounts</strong>, •••• for every amount and none in reminders, also on the eye at the top.</li>
+        <li><strong>Dates</strong>: <strong>My month starts on</strong>, <strong>Week starts on</strong>, <strong>Date order</strong>.</li>
+        <li><strong>Look</strong>: <strong>Theme</strong> (As the phone, Light, Dark) and <strong>True black</strong> for OLED screens.</li>
+        <li><strong>Lists</strong>: Accounts, Categories, Plans, Payees, Tags and Templates. Rename, merge or delete. A payee shows <strong>What it fills in</strong> (its last category and split), which you can <strong>Forget</strong>.</li>
+        <li><strong>Backup and export</strong>, and <strong>About</strong>: the version, <strong>What's new</strong> and the licences.</li>
+      </ul>
+
+      <h2 id="undo">Undo</h2>
+      <p>Paying, skipping, adding, deleting, merging, renaming, filling from a template, removing a limit or a goal: each shows a bar with <strong>Undo</strong> for a few seconds. Undo after Paid removes the payment and puts the plan back as it was.</p>
+
+      <h2 id="help">Getting help</h2>
+      <p>Something not as described here, or an idea? The <a href="support">Support page</a> has the answers to common questions and how to reach us; one developer reads every message. Your version is under <strong>Settings › About</strong>.</p>
+    </div>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Footer"><ul><li><a href="privacy">Privacy</a></li><li><a href="licenses">Licenses</a></li><li><a href="guide">Guide</a></li><li><a href="support">Support</a></li><li><a href="https://github.com/nickprotop/libella-public/issues">Report a problem</a></li></ul></nav>
+    <p>&copy; 2026 Nikolaos Protopappas</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open-source licenses | Libella</title>
+<meta name="description" content="The open-source software and fonts Libella is built with, and their licenses.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F5F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1620" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/bricolage_grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/libella.css">
+<script src="assets/theme.js"></script>
+<script src="assets/header.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="icon.svg" alt="" width="34" height="34"><span>Libella</span></a>
+    <nav class="site-nav" aria-label="Main"><a class="navlink" href="guide">Guide</a><a class="navlink" href="support">Support</a><a class="navlink" href="privacy">Privacy</a><details class="nav-menu"><summary aria-label="Menu" title="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="menu"><a href="guide">Guide</a><a href="support">Support</a><a href="privacy">Privacy</a></div></details><details class="theme-menu" id="theme-menu" hidden><summary aria-label="Theme" title="Theme"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></summary><div class="menu" role="group" aria-label="Theme"><button type="button" data-theme-choice="system" aria-pressed="true">System</button><button type="button" data-theme-choice="light" aria-pressed="false">Light</button><button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button></div></details><a class="btn btn-ink btn-small" href="./#get"><svg class="play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Get the app</span></a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="page">
+  <div class="wrap">
+    <div class="page-head">
+      <h1>Open-source licenses</h1>
+      <p class="sub">Libella is built on the work of many open-source projects. Thank you to everyone behind them.</p>
+    </div>
+
+    <div class="prose">
+      <h2 id="fonts">Fonts</h2>
+      <ul class="libs">
+        <li><a class="name" href="https://github.com/ateliertriay/bricolage" rel="noopener">Bricolage Grotesque</a><span class="lic">SIL OFL 1.1</span><span class="what">Display typeface, in the app and on this site. <a href="assets/licenses/OFL-bricolage.txt">License text</a></span></li>
+        <li><a class="name" href="https://github.com/sharanda/manrope" rel="noopener">Manrope</a><span class="lic">SIL OFL 1.1</span><span class="what">Body typeface, in the app and on this site. <a href="assets/licenses/OFL-manrope.txt">License text</a></span></li>
+      </ul>
+
+      <h2 id="libraries">Libraries in the app</h2>
+      <ul class="libs">
+        <li><a class="name" href="https://kotlinlang.org/" rel="noopener">Kotlin and kotlinx</a><span class="lic">Apache-2.0</span><span class="what">The language, coroutines and serialization.</span></li>
+        <li><a class="name" href="https://developer.android.com/jetpack/compose" rel="noopener">Jetpack Compose</a><span class="lic">Apache-2.0</span><span class="what">UI toolkit: Compose UI, Animation, Material 3 and Material Icons.</span></li>
+        <li><a class="name" href="https://developer.android.com/jetpack/androidx" rel="noopener">AndroidX Core and Activity</a><span class="lic">Apache-2.0</span><span class="what">Android platform support libraries.</span></li>
+        <li><a class="name" href="https://developer.android.com/guide/navigation" rel="noopener">AndroidX Navigation</a><span class="lic">Apache-2.0</span><span class="what">Moving between screens.</span></li>
+        <li><a class="name" href="https://developer.android.com/topic/libraries/architecture/lifecycle" rel="noopener">AndroidX Lifecycle</a><span class="lic">Apache-2.0</span><span class="what">ViewModels and lifecycle-aware state.</span></li>
+        <li><a class="name" href="https://developer.android.com/training/data-storage/room" rel="noopener">AndroidX Room</a><span class="lic">Apache-2.0</span><span class="what">The on-device database.</span></li>
+        <li><a class="name" href="https://developer.android.com/topic/libraries/architecture/datastore" rel="noopener">AndroidX DataStore</a><span class="lic">Apache-2.0</span><span class="what">Settings.</span></li>
+        <li><a class="name" href="https://developer.android.com/topic/libraries/architecture/workmanager" rel="noopener">AndroidX WorkManager</a><span class="lic">Apache-2.0</span><span class="what">The morning reminder and automatic backups.</span></li>
+        <li><a class="name" href="https://dagger.dev/hilt/" rel="noopener">Dagger and Hilt</a><span class="lic">Apache-2.0</span><span class="what">Dependency injection.</span></li>
+      </ul>
+      <p>The Apache License 2.0 is at <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener">apache.org/licenses/LICENSE-2.0</a>.</p>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Footer"><ul><li><a href="privacy">Privacy</a></li><li><a href="licenses">Licenses</a></li><li><a href="guide">Guide</a></li><li><a href="support">Support</a></li><li><a href="https://github.com/nickprotop/libella-public/issues">Report a problem</a></li></ul></nav>
+    <p>&copy; 2026 Nikolaos Protopappas</p>
+  </div>
+</footer>
+</body>
+</html>

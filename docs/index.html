@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Libella: money for a business and a home run from the same pocket</title>
+<meta name="description" content="An Android money app for people who run a business and a home with the same money. Split one payment across categories and across business and household, let bills and income come back on their own, see the month ahead and the loan's interest apart. No account, no ads, nothing leaves your phone.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F5F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1620" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/bricolage_grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/libella.css">
+<script src="assets/theme.js"></script>
+<script src="assets/header.js" defer></script>
+<script src="assets/zoom.js" defer></script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Libella">
+<meta property="og:title" content="Libella: feel the rhythm of your money">
+<meta property="og:description" content="Money for a business and a home run from the same pocket: split payments across both, bills that come back on their own, the month ahead at a glance. No account, no ads, nothing leaves your phone.">
+<meta property="og:image" content="https://nickprotop.github.io/libella-public/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="icon.svg" alt="" width="34" height="34"><span>Libella</span></a>
+    <nav class="site-nav" aria-label="Main"><a class="navlink" href="guide">Guide</a><a class="navlink" href="support">Support</a><a class="navlink" href="privacy">Privacy</a><details class="nav-menu"><summary aria-label="Menu" title="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="menu"><a href="guide">Guide</a><a href="support">Support</a><a href="privacy">Privacy</a></div></details><details class="theme-menu" id="theme-menu" hidden><summary aria-label="Theme" title="Theme"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></summary><div class="menu" role="group" aria-label="Theme"><button type="button" data-theme-choice="system" aria-pressed="true">System</button><button type="button" data-theme-choice="light" aria-pressed="false">Light</button><button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button></div></details><a class="btn btn-ink btn-small" href="#get"><svg class="play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Get the app</span></a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div>
+      <h1 id="hero-title">Feel the rhythm of your money.</h1>
+      <p class="lede">Libella is an Android money app for people who run a business and a home with the same money: a practice, a studio, a shop, freelance work. One receipt can be part home and part business, and Libella keeps each part where it belongs. Rent, bills, income and loan payments come back on their own, due and late, and the app shows where you are in the month, not a pie chart.</p>
+      <p class="lede">No account, no ads, no connection: everything stays on your phone. A month free with everything, then €9.99 once.</p>
+      <div class="cta-row" id="get">
+        <span class="btn btn-ink" aria-disabled="true"><svg class="play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Coming soon to Google Play</span></span>
+        <span class="cta-note">For Android phones. English for now. Google Play sets each country's price.</span>
+      </div>
+    </div>
+    <figure class="phone">
+      <picture>
+        <source srcset="assets/shots/01-now-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+        <img src="assets/shots/01-now-light.webp" width="540" height="1080" fetchpriority="high" alt="The Now screen: what you have and what you owe, everyday money split between Household and Business, the month so far against your usual, and a power bill two days late waiting under Needs you.">
+      </picture>
+    </figure>
+  </div>
+</section>
+
+<section class="situations" aria-label="Three examples">
+  <div class="wrap">
+    <ul class="situation-cards">
+      <li><a href="#split"><h2>€80 at the supermarket, two lives.</h2><p>€55 of food and €15 of cleaning for home, €10 of office supplies for the studio. Entered once, counted where each part belongs.</p></a></li>
+      <li><a href="#rhythm"><h2>Rent waits for you. The software bill doesn't.</h2><p>Some payments you confirm on the day; fixed direct debits record themselves. Either way you never type them again.</p></a></li>
+      <li><a href="#loans"><h2>A car loan, interest apart.</h2><p>Each instalment split into what you still owe and the interest, from the loan's own schedule. Only the interest is a cost.</p></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="split" aria-labelledby="split-title">
+  <div class="wrap split flip">
+    <div class="copy">
+      <h2 id="split-title">One payment, many parts, two domains.</h2>
+      <p>Every amount belongs to the household or to the business: not the category, not the shop, each part of each payment. So the same supermarket, the same card and the same cash can serve both, and the totals are still right.</p>
+      <ul class="ledger">
+        <li><b>Split by amount</b><span>Into parts, each with its own category, need, tags and domain.</span></li>
+        <li><b>Shared accounts</b><span>Cash or a card used for both: Libella keeps each domain's share of it.</span></li>
+        <li><b>Profits taken home</b><span>Money moved from the business to the household is neither income nor spending.</span></li>
+        <li><b>See one or both</b><span>Every screen shows Household, Business or both together, each payment marked.</span></li>
+        <li><b>For the accountant</b><span>Deductible marks, the VAT and the supplier's tax number, exported for any period. Libella records VAT; it never says what you owe.</span></li>
+      </ul>
+    </div>
+    <div class="media media-stack">
+      <div class="media-pair">
+        <figure class="phone">
+          <picture>
+            <source srcset="assets/shots/05-split-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+            <img src="assets/shots/05-split-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="A supermarket payment of €80 in three parts: Supermarket €55 and Cleaning and supplies €15 for the household, Office and supplies €10 for the business.">
+          </picture>
+        </figure>
+        <figure class="phone">
+          <picture>
+            <source srcset="assets/shots/04-month-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+            <img src="assets/shots/04-month-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="The month's payments by day, each marked with a house for the household, a briefcase for the business, or both for a split.">
+          </picture>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="rhythm" aria-labelledby="rhythm-title">
+  <div class="wrap split">
+    <div class="copy">
+      <h2 id="rhythm-title">Bills and income that come back on their own.</h2>
+      <p>Rent, power, the phone, a client's retainer, salary: each is a plan that comes back on its day. On the day it shows under Needs you with one button, Paid or Received; a late one turns amber, never red.</p>
+      <ul class="ledger">
+        <li><b>Waits for you</b><span>The default: you confirm it, with the real amount when it varies.</span></li>
+        <li><b>Records itself</b><span>Fixed direct debits, recorded on their date, still yours to edit.</span></li>
+        <li><b>The card's bill</b><span>A card's payment day pays it from the account you choose.</span></li>
+        <li><b>A year at a glance</b><span>Under each plan, its months: paid, paid late, due now, coming.</span></li>
+        <li><b>A reminder in the morning</b><span>What's due today, what turned late, and what an account can't cover tomorrow.</span></li>
+      </ul>
+    </div>
+    <div class="media">
+      <figure class="phone">
+        <picture>
+          <source srcset="assets/shots/10-plans-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+          <img src="assets/shots/10-plans-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="Plans: the power bill late, the water due today, internet and music streaming recording themselves, each with its year of months filled in.">
+        </picture>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="ahead" aria-labelledby="ahead-title">
+  <div class="wrap split flip">
+    <div class="copy">
+      <h2 id="ahead-title">The months ahead, day by day.</h2>
+      <p>Ahead draws your everyday money's balance for the next three months, with every plan paid on its day, and points at its lowest day. Then ask it.</p>
+      <ul class="ledger">
+        <li><b>Can I afford it?</b><span>The first day an amount can go without dropping under the cushion you keep.</span></li>
+        <li><b>Stop a plan</b><span>What the line looks like without that subscription.</span></li>
+        <li><b>Change a bill's date</b><span>Move a payment and see whether the dip goes away.</span></li>
+        <li><b>Short before it happens</b><span>A payment an account won't cover is said in advance, with the amount it's short.</span></li>
+      </ul>
+    </div>
+    <div class="media">
+      <figure class="phone">
+        <picture>
+          <source srcset="assets/shots/06-ahead-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+          <img src="assets/shots/06-ahead-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="Ahead: the lowest point ahead, €7,694 on 3 February, a bar for each day's balance until the end of February, and the What if questions.">
+        </picture>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="stats" aria-labelledby="stats-title">
+  <div class="wrap split">
+    <div class="copy">
+      <h2 id="stats-title">Stats that answer questions.</h2>
+      <p>Not a pie chart of categories: what is fixed, what you can't avoid, what was a choice, and how this month is going against your usual one, for the household, the business, or both.</p>
+      <ul class="ledger">
+        <li><b>Your usual</b><span>After three months, each month is set against what's usual for you.</span></li>
+        <li><b>Needs</b><span>Fixed, unavoidable, avoidable for money out; regular or occasional for money in.</span></li>
+        <li><b>Business and household</b><span>The business's profit and the home's left over, side by side.</span></li>
+        <li><b>By category, payee, need or tag</b><span>Tap any line for the payments behind it.</span></li>
+        <li><b>Reports</b><span>A period on one page, saved as a PDF or shared.</span></li>
+      </ul>
+    </div>
+    <div class="media">
+      <figure class="phone">
+        <picture>
+          <source srcset="assets/shots/07-stats-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+          <img src="assets/shots/07-stats-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="Stats for December, both domains: in €2,470, out €1,497, left over €973, set against your usual month, then each month's money in and out as bars.">
+        </picture>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="loans" aria-labelledby="loans-title">
+  <div class="wrap split flip">
+    <div class="copy">
+      <h2 id="loans-title">Loans done properly.</h2>
+      <p>Add a loan with its rate and payments, and Libella works out its schedule: each instalment's interest and capital, when it's paid off, and the interest still to pay. The capital lowers what you owe; only the interest counts as spending.</p>
+      <ul class="ledger">
+        <li><b>Every common kind</b><span>Level payments, level capital or interest only, with grace months, a balloon and rate changes.</span></li>
+        <li><b>The bank's figures</b><span>Type the bank's payment or what it says you owe, and Libella follows it.</span></li>
+        <li><b>Pay it off sooner?</b><span>See what an extra payment saves, in interest and in months.</span></li>
+        <li><b>People too</b><span>Money lent to a friend or owed to family, with who owes whom.</span></li>
+      </ul>
+    </div>
+    <div class="media">
+      <figure class="phone">
+        <picture>
+          <source srcset="assets/shots/09-loan-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+          <img src="assets/shots/09-loan-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="A car loan: €8,600 owed, next payment €253.52 on 10 January with €27.95 of it interest, paid off in December 2029, €527 of interest still to pay.">
+        </picture>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="quick" aria-labelledby="quick-title">
+  <div class="wrap split">
+    <div class="copy">
+      <h2 id="quick-title">Type it the way you'd say it.</h2>
+      <p>"trattoria 46 card" is a payment: Libella remembers where Trattoria goes and what kind of spending it was. The coffee you buy every day is a template: tap it and type only the amount, or keep its amount and add it in one tap.</p>
+      <ul class="ledger">
+        <li><b>Quick add</b><span>Amount, payee, account and day in a few words; the rest from memory.</span></li>
+        <li><b>Templates</b><span>Up to four pinned in quick add; "coffee 3" uses the Coffee one.</span></li>
+        <li><b>Nothing guessed silently</b><span>Every filled-in field shows before you add, and Undo is there after.</span></li>
+      </ul>
+    </div>
+    <div class="media media-stack">
+      <div class="media-pair">
+        <figure class="phone">
+          <picture>
+            <source srcset="assets/shots/02-quickadd-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+            <img src="assets/shots/02-quickadd-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="Quick add with &quot;trattoria 46 card&quot; typed: out, €46, Trattoria, Card, Restaurants, avoidable as last time, household, today.">
+          </picture>
+        </figure>
+        <figure class="phone">
+          <picture>
+            <source srcset="assets/shots/03-template-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+            <img src="assets/shots/03-template-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="The Coffee template asking how much, with €3.50 typed, last time's amount as a hint, and its café, cash account and category filled in.">
+          </picture>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="everyday" aria-labelledby="everyday-title">
+  <div class="wrap everyday-wrap">
+    <div>
+      <h2 id="everyday-title">And the everyday parts, done properly.</h2>
+      <div class="everyday">
+        <div><h3>Limits and goals</h3><p>A monthly limit for a category or a need, and a goal for a savings account: how much, by when.</p></div>
+        <div><h3>Search everything</h3><p>By words, amount, date, account, category or domain, and what you find adds up.</p></div>
+        <div><h3>Every account</h3><p>Bank, cash, cards with their limit and payment day, savings, loans, and the people you lend to.</p></div>
+        <div><h3>Hide the amounts</h3><p>One tap hides every figure, for showing the app across a table.</p></div>
+        <div><h3>Backups you hold</h3><p>Everything to a file you keep, and back. A restore saves what's there first.</p></div>
+        <div><h3>Export for the accountant</h3><p>Every payment of a period, part by part, with your deductible marks and the VAT, as a CSV file.</p></div>
+        <div><h3>Colours that mean something</h3><p>Money in green, out in orange, owed in purple, red only below zero, late in amber. Each one a switch.</p></div>
+        <div><h3>Light, dark, true black</h3><p>The ink-and-saffron look, in the theme your phone uses or the one you pick.</p></div>
+        <div><h3>Undo</h3><p>Adding, deleting, paying, skipping: each says what it did and can be taken back.</p></div>
+      </div>
+    </div>
+    <figure class="phone">
+      <picture>
+        <source srcset="assets/shots/11-limits-dark.webp" data-dark media="(prefers-color-scheme: dark)">
+        <img src="assets/shots/11-limits-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="Limits: eating out €56 of €150 for the household, avoidable spending €61 of €300 across both domains.">
+      </picture>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="price" aria-labelledby="price-title">
+  <div class="wrap">
+    <div class="copy">
+      <h2 id="price-title">A month free, then yours.</h2>
+      <p>No subscription and no account. Use everything for a month; then one payment of €9.99 through Google Play keeps it working, on every phone signed in to your Google account.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <h3>The first month</h3>
+        <p class="price">Free, everything on</p>
+        <ul>
+          <li>Every feature, with no limits</li>
+          <li>No account, no card details</li>
+          <li>Starts the day you first open it</li>
+        </ul>
+      </div>
+      <div class="plan pro">
+        <h3>Libella</h3>
+        <p class="price">€9.99, once</p>
+        <ul>
+          <li>Keeps adding and changing payments</li>
+          <li>Comes back with your Google account on a new phone</li>
+          <li>Unpaid, nothing is lost: everything stays readable, and you can export and back it up</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="privacy" aria-labelledby="privacy-title">
+  <div class="wrap">
+    <div class="copy">
+      <h2 id="privacy-title">Your money stays on your phone.</h2>
+    </div>
+    <div class="stance">
+      <div><h3>No connection</h3><p>Libella doesn't ask for the internet at all. Nothing you enter can leave the phone unless you export it.</p></div>
+      <div><h3>No ads, no tracking</h3><p>No analytics, no crash reporters, no advertising IDs. This website has none either.</p></div>
+      <div><h3>No bank logins</h3><p>Libella never asks for your bank's password. You enter what you spend; it's yours alone.</p></div>
+    </div>
+    <p class="policies-note">Read exactly what the app keeps in the <a href="privacy">privacy policy</a>.</p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="band-title">
+  <div class="wrap">
+    <h2 id="band-title">Put your money on a rhythm.</h2>
+    <p>Libella is coming soon to Google Play for Android phones: a month free, then €9.99 once.</p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Footer"><ul><li><a href="privacy">Privacy</a></li><li><a href="licenses">Licenses</a></li><li><a href="guide">Guide</a></li><li><a href="support">Support</a></li><li><a href="https://github.com/nickprotop/libella-public/issues">Report a problem</a></li></ul></nav>
+    <p>&copy; 2026 Nikolaos Protopappas</p>
+  </div>
+</footer>
+</body>
+</html>
