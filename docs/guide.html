@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>User guide | Libella</title>
-<meta name="description" content="How to use Libella: the two domains and split payments, quick add and templates, Now, Month and Ahead, plans, accounts and loans, stats, the accountant's export and backups.">
+<meta name="description" content="How to use Libella: the two domains and split payments, adding a payment and templates, Now, Month and Ahead, plans, accounts and loans, stats, the accountant's export and backups.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F3F5F8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0F1620" media="(prefers-color-scheme: dark)">
@@ -41,7 +41,7 @@
       <h2 id="start-here-title">Start here: what are you doing?</h2>
       <ul>
         <li><strong>Paying for home and business from one pocket</strong>: <a href="#domains">The two domains</a> · <a href="#split">Splitting a payment</a> · <a href="#between">Money between domains</a></li>
-        <li><strong>Adding a coffee in two seconds</strong>: <a href="#quick-add">Quick add</a> · <a href="#templates">Templates</a></li>
+        <li><strong>Adding a coffee in two seconds</strong>: <a href="#editor">The payment editor</a> · <a href="#templates">Templates</a></li>
         <li><strong>Rent, bills and salary every month</strong>: <a href="#plans">Plans</a> · <a href="#needs-you">Needs you</a></li>
         <li><strong>Will the money last until payday?</strong>: <a href="#ahead">Ahead</a> · <a href="#what-if">What if…</a></li>
         <li><strong>A loan or a mortgage</strong>: <a href="#loans">Loans</a></li>
@@ -63,7 +63,6 @@
         </li>
         <li><a href="#adding">Adding money</a>
           <ol>
-            <li><a href="#quick-add">Quick add</a></li>
             <li><a href="#templates">Templates</a></li>
             <li><a href="#editor">The payment editor</a></li>
           </ol>
@@ -104,7 +103,7 @@
     <div class="prose">
       <h2 id="start">Getting started</h2>
       <p>The first time you open Libella it asks three things. <strong>Your money is in…</strong>: the currency of your accounts and totals. <strong>Household only, or a business too?</strong>: with a business, every payment (or every part of one) belongs to the household or the business; with <strong>Household only</strong>, Libella reads as a plain personal money app and never mentions domains. Then <strong>Where's your money?</strong>: tap a kind (Bank account, Cash, Credit card, Savings, Investment, Loan or mortgage, Business bank) and type what it holds today, in its own words: cash "In your wallet now", a bank "Balance today, as your bank app shows it", a card "Owed today". Add more later whenever you like. Moving from another phone? <strong>Restore from a backup</strong> brings everything back instead.</p>
-      <p>There's no account to make and nothing to connect: you enter payments yourself, and <a href="#quick-add">quick add</a>, <a href="#templates">templates</a> and <a href="#plans">plans</a> do most of the typing. Libella is free with everything for a month, then €9.99 once.</p>
+      <p>There's no account to make and nothing to connect: you enter payments yourself, and <a href="#templates">templates</a> and <a href="#plans">plans</a> do most of the typing. Libella is free with everything for a month, then €9.99 once.</p>
       <p>Four tabs sit at the bottom: <strong>Ledger</strong> (where you are, how you got here, where you're heading), <strong>Accounts</strong>, <strong>Stats</strong> and <strong>Plans</strong>. The round button on each adds what that page is about: a payment on Ledger, <strong>+ Account</strong>, <strong>+ Plan</strong>, <strong>+ Limit</strong>. Settings is the gear at the top right.</p>
 
       <h2 id="domains">The two domains</h2>
@@ -144,41 +143,16 @@
       <p>With a shared account in the move, chips offer <strong>Just moving</strong> (the default: money changes place, not domain) and the moves its accounts allow. Inside one shared account, a move changes only each domain's share; no money moves. Stats shows both moves on their own lines, and in Both domains they cancel out.</p>
 
       <h2 id="adding">Adding money</h2>
-      <h3 id="quick-add">Quick add</h3>
-      <p>The round <strong>+</strong> on Ledger opens quick add (on Accounts, Plans and Limits, a long press on their button does). <strong>Type it as you'd say it</strong>: an amount and a payee, then an account, a day, <strong>#tags</strong> or how often if you like.</p>
-      <ul>
-        <li><em>"supermarket 80"</em>, <em>"80,50 bakery"</em>: either decimal mark works.</li>
-        <li><em>"fuel 45 card"</em>, <em>"office rent 900 business bank"</em>: the account by name.</li>
-        <li><em>"salary 2400"</em>, <em>"refund +150"</em>: money in.</li>
-        <li><em>"lunch 18 #work"</em>, <em>"coffee 3 yesterday"</em>, <em>"dinner 60 on 12 Dec"</em>.</li>
-        <li><em>"rent 600 every month on the 1st"</em>: a <a href="#plans">plan</a>.</li>
-      </ul>
-      <p>What it understood shows as chips under the field: In or Out, the amount, the payee, the account, the category this payee had last, the domain and the day. Tap the account, category or day chip to choose another. Libella picks no account for you: the one you typed, else the payee's last, else it asks. Then <strong>Add</strong>, or <strong>Edit</strong> for the full editor with all of it filled in.</p>
-      <figure class="phone guide-shot">
-        <picture>
-          <source srcset="assets/shots/02-quickadd-dark.webp" data-dark media="(prefers-color-scheme: dark)">
-          <img src="assets/shots/02-quickadd-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="Quick add with “trattoria 46 card” typed, and its chips: Out, €46, Trattoria, Card, Restaurants, Household and Today.">
-        </picture>
-      </figure>
-      <p>A payment that looks like one already there (same amount, day and payee) asks first: <strong>Add again</strong>, or leave it.</p>
-
       <h3 id="templates">Templates</h3>
       <p>A template is a payment you add often, kept to fill in again: in or out, payee, account, category (a split as shares, so any amount splits the same way), domain and tags. Everything but the date.</p>
       <ul>
-        <li><strong>In quick add</strong>, before you type, your <strong>Pinned templates</strong> come first (four at most), then <strong>All templates</strong>. Typing narrows them to the ones whose name or payee matches, and a sentence starting with a template's name uses it: <em>"coffee 3"</em>, or <em>"coffee 3 cash"</em> to pay from another account.</li>
         <li><strong>Its amount</strong> is asked each time, with last time's as a hint (<em>"Coffee: how much?"</em>), or kept: then a tap adds it at once. In the lists, a template shows an amount only when it keeps one.</li>
         <li><strong>In the payment editor</strong>, a new payment has <strong>From a template</strong>; a saved one's <strong>⋮</strong> menu has <strong>Fill from a template</strong> and <strong>Save as a template</strong>. On an empty payment it fills at once. Over rows already set, it lists what changes (old → new) and asks: <strong>Fill all</strong> or <strong>Only the empty rows</strong>. The date, and an amount already typed, never change, and Undo follows either.</li>
-        <li><strong>Settings › Lists › Templates</strong>: the pinned ones first (arrows set their order), then the rest; <strong>+ Template</strong> starts a blank one. Each opens in the payment editor with its <strong>Name, as quick add shows it</strong>, <strong>Ask the amount each time</strong> and <strong>Pinned in quick add</strong>. Deleting a template never touches the payments made from it.</li>
+        <li><strong>Settings › Lists › Templates</strong>: A to Z; <strong>+ Template</strong> starts a blank one. Each opens in the payment editor with its <strong>Name</strong> and <strong>Ask the amount each time</strong>. Deleting a template never touches the payments made from it.</li>
       </ul>
-      <figure class="phone guide-shot">
-        <picture>
-          <source srcset="assets/shots/03-template-dark.webp" data-dark media="(prefers-color-scheme: dark)">
-          <img src="assets/shots/03-template-light.webp" width="540" height="1080" loading="lazy" decoding="async" alt="The Coffee template asking “Coffee: how much?”, with 3.50 typed and “Last time €3.50” under it.">
-        </picture>
-      </figure>
 
       <h3 id="editor">The payment editor</h3>
-      <p>At the top, <strong>Out</strong>, <strong>In</strong> or <strong>Transfer</strong>, then the amount, big. Every amount opens Libella's own keypad, which also adds up: <em>12,40 + 7,60</em>, or <em>600 ÷ 3</em>. Under it, <a href="#split">Split it</a>, then one card of rows, each with its current value, a tap opening the choice: payee, category, domain, account, date and <strong>Repeats</strong>. <strong>Tags and note</strong> and <strong>For the accountant</strong> open when you need them.</p>
+      <p>The round <strong>+</strong> on Ledger opens it (on an account's page, with that account already chosen; on Accounts, Plans and Limits, a long press on their button does). At the top, <strong>Out</strong>, <strong>In</strong> or <strong>Transfer</strong>, then the amount, big. Every amount opens Libella's own keypad, which also adds up: <em>12,40 + 7,60</em>, or <em>600 ÷ 3</em>. Under it, <a href="#split">Split it</a>, then one card of rows, each with its current value, a tap opening the choice: payee, category, domain, account, date and <strong>Repeats</strong>. <strong>Tags and note</strong> and <strong>For the accountant</strong> open when you need them.</p>
       <ul>
         <li><strong>Category</strong> opens on your recent ones, with a search field; a name not there offers <strong>New category</strong>, and the pencil edits the list in place. Categories nest as deep as you like.</li>
         <li><strong>Account</strong> shows the usual ones first, with their balances; a long press opens an account's page.</li>
@@ -224,7 +198,7 @@
       </ul>
 
       <h2 id="plans">Plans</h2>
-      <p>A plan is a payment that comes back: rent, salary, the power bill, a subscription, a card or a loan's payment. Make one by choosing <strong>Repeats</strong> in the payment editor (daily to yearly, workdays, the last day of the month, ending after a number of times or on a date), by typing it in quick add, or with <strong>+ Plan</strong>. The Plans tab lists them under <strong>Money out</strong>, <strong>Money in</strong> and <strong>Moves and card payments</strong>, following the ledger's domain filter.</p>
+      <p>A plan is a payment that comes back: rent, salary, the power bill, a subscription, a card or a loan's payment. Make one by choosing <strong>Repeats</strong> in the payment editor (daily to yearly, workdays, the last day of the month, ending after a number of times or on a date), or with <strong>+ Plan</strong>. The Plans tab lists them under <strong>Money out</strong>, <strong>Money in</strong> and <strong>Moves and card payments</strong>, following the ledger's domain filter.</p>
       <p>Each plan has its own way of arriving:</p>
       <ul>
         <li><strong>Waits for you</strong> (the default): on its date it shows under <a href="#needs-you">Needs you</a> and one tap records it. Not recorded after its day, it's late, in amber.</li>
